@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: grid;
+    grid-template-columns: 2fr 3fr 3fr;
+    place-items: center;
+    background-color: #cccccc;
+}
+header > nav{
+    padding: 0 1rem 0 0;
+}
+header > img{
+    width: 3rem;
+}
+header ul{
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+header a{
+    text-decoration: none;
+    color: #eee;
+    background-color: #ff5555;
+    padding: .5rem;
+    border-radius: .5rem;
+}
